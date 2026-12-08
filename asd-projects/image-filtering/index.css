@@ -1,3 +1,9 @@
+
+
+
+
+
+
 .square {
   width: 20px;
   height: 20px;
@@ -12,6 +18,11 @@ body > div {
   position: relative;
   top: 350px;
 }
+#button-box2 {
+  position: relative;
+  top: 360px;
+}
+
 
 button {
   width: 120px;
@@ -20,9 +31,29 @@ button {
 }
 
 #apply {
-  background: green;
+  background: green
 }
 
 #reset {
-  background: red;
+  background: maroon;
 }
+#blue {
+  background: blue
+}
+#green {
+  background: rgb(0, 255, 0)
+}
+#red {
+  background: red
+}
+#unblue {
+  background: rgb(0, 0, 155)
+}
+#ungreen {
+  background: rgb(0, 155, 0)
+}
+#unred {
+  background: rgb(155, 0, 0)
+}
+
+
